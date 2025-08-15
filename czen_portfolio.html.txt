@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CZEN SHOP Portfolio</title>
+<style>
+  body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f9f9f9; color:#333; }
+  header { background:#fff; padding:20px; text-align:center; box-shadow:0 2px 5px rgba(0,0,0,0.1);}
+  header h1 { margin:0; color:#111; }
+  header p { margin:5px 0; color:#777; }
+
+  .section { padding:40px 20px; max-width:1200px; margin: auto; }
+  .section h2 { text-align:center; margin-bottom:30px; color:#222; }
+  
+  .products { display:grid; grid-template-columns:repeat(auto-fit, minmax(250px,1fr)); gap:20px; }
+  .product-card { background:#fff; padding:20px; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1); text-align:center; }
+  .product-card img { max-width:100%; border-radius:5px; }
+  .product-card h3 { margin:10px 0 5px; }
+  .product-card p { color:#555; margin:5px 0; }
+  .product-card span { font-weight:bold; color:#111; }
+
+  .contact { text-align:center; background:#fff; padding:40px 20px; margin-top:20px; border-top:1px solid #ddd; }
+  .contact a { display:inline-block; margin:10px; padding:12px 25px; background:#25D366; color:#fff; text-decoration:none; border-radius:5px; font-weight:bold; }
+  .footer { text-align:center; padding:20px; color:#777; font-size:14px; }
+
+</style>
+</head>
+<body>
+
+<header>
+  <h1>CZEN SHOP</h1>
+  <p>Premium Sunglasses, Clothing, Watches & Accessories</p>
+</header>
+
+<section class="section" id="products">
+  <h2>Our Products</h2>
+  <div class="products">
+    <div class="product-card">
+      <img src="sunglasses1.jpg" alt="Sunglasses 1">
+      <h3>Polarized Sunglasses</h3>
+      <p>UV Protection, Stylish Design</p>
+      <span>₹1000</span>
+    </div>
+    <div class="product-card">
+      <img src="tshirt1.jpg" alt="T-Shirt 1">
+      <h3>Premium T-Shirt</h3>
+      <p>Comfortable, Trendy</p>
+      <span>₹700</span>
+    </div>
+    <div class="product-card">
+      <img src="watch1.jpg" alt="Watch 1">
+      <h3>Luxury Watch</h3>
+      <p>Elegant & Durable</p>
+      <span>₹2500</span>
+    </div>
+    <!-- तुम्ही जास्त products इथे add करू शकता -->
+  </div>
+</section>
+
+<section class="contact">
+  <h2>Contact Us / Order Now</h2>
+  <a href="https://wa.me/919545750174" target="_blank">WhatsApp वर संपर्क करा</a>
+  <p>Follow us on Instagram: <a href="https://instagram.com/ashva_studio" target="_blank">@ashva_studio</a></p>
+</section>
+
+<div class="footer">
+  &copy; 2025 CZEN SHOP. All Rights Reserved.
+</div>
+
+</body>
+</html>
